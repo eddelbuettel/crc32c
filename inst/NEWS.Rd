@@ -3,6 +3,14 @@
 \newcommand{\ghpr}{\href{https://github.com/eddelbuettel/crc32c/pull/#1}{##1}}
 \newcommand{\ghit}{\href{https://github.com/eddelbuettel/crc32c/issues/#1}{##1}}
 
+\section{Changes in version 0.0.4 (2026-12-15)}{
+  \itemize{
+    \item Update CMake minimum version to not trigger a false positive 'WARN'
+    at CRAN
+    \item Regular maintenance to build and continuous integration files
+  }
+}
+
 \section{Changes in version 0.0.3 (2025-03-25)}{
   \itemize{
     \item Support cross-compilation by setting CC and CXX in Makevars.in
